@@ -3,7 +3,7 @@
   "packages": {
     ".": {
       "release-type": "simple",
-      "package-name": "commons-telegram-bot",
+      "package-name": "commons-telegram",
       "extra-files": [
         "build.gradle.kts"
       ]

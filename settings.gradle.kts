@@ -1,1 +1,1 @@
-rootProject.name = "commons-telegram-bot"
+rootProject.name = "commons-telegram"

@@ -1,4 +1,4 @@
-# Commons Telegram Bot
+# Commons Telegram
 
 Reusable Spring Boot library / starter for Telegram Bot integration.
 
