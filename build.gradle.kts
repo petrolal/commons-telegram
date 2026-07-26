@@ -61,7 +61,7 @@ publishing {
     repositories {
         maven {
             name = "GitHubPackages"
-            url = uri("https://maven.pkg.github.com/petrolal/commons-telegram-bot")
+            url = uri("https://maven.pkg.github.com/petrolal/commons-telegram")
             credentials {
                 username = System.getenv("GITHUB_ACTOR") ?: "petrolal"
                 password = System.getenv("GITHUB_TOKEN") ?: System.getenv("GH_PAT")
