@@ -61,10 +61,10 @@ publishing {
     repositories {
         maven {
             name = "GitHubPackages"
-            url = uri("https://maven.pkg.github.com/petrolal/commons-telegram")
+            url = uri("https://maven.pkg.github.com/" + (System.getenv("GITHUB_REPOSITORY") ?: "petrolal/commons-telegram"))
             credentials {
-                username = System.getenv("GITHUB_ACTOR") ?: "petrolal"
-                password = System.getenv("GITHUB_TOKEN") ?: System.getenv("GH_PAT")
+                username = project.findProperty("gpr.user") as String? ?: System.getenv("GITHUB_ACTOR")
+                password = project.findProperty("gpr.key") as String? ?: System.getenv("GITHUB_TOKEN")
             }
         }
     }
